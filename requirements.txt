@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+chromadb
+langchain
+langchain-community
+openai
+PyPDF2
+pdfminer.six
+PyJWT
+pydantic>=2
